@@ -21,6 +21,8 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\usuario\Documents\GitHub\AccesoADatosProgramacionesMoviles\driveworkspace"/>
+			<item value="C:\Users\usuario\Documents\GitHub\AccesoADatosProgramacionesMoviles"/>
 			<item value="G:\Shared drives\DAMHermanosMachado\1ºDAMHermanosMachado\ProgramacionHermanosMachado\Examen28DeAbril\SwingCitasMedicasFuentes"/>
 			<item value="G:\Shared drives\DAMHermanosMachado\driveworkspace"/>
 			<item value="G:\Unidades compartidas\DAMHermanosMachado\driveworkspace\InterfacesGraficas"/>
